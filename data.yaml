@@ -1,0 +1,12 @@
+path: dataset
+
+train: images/train
+val: images/val
+
+names:
+  0: pen
+  1: eraser
+  2: bottle
+  3: scale
+  4: remote
+  5: mobile
